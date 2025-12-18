@@ -1,0 +1,57 @@
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\KittySimple.csproj.AssemblyReference.cache
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\App.g.cs
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\KittySimple_Content.g.cs
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\KittySimple_MarkupCompile.cache
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\KittySimple.g.resources
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\KittySimple.Properties.Resources.resources
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\KittySimple.csproj.GenerateResource.cache
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\KittySimple.csproj.CoreCompileInputs.cache
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\LoginWindow.baml
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\SupplierWindow.baml
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\LoginWindow.g.cs
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\SupplierWindow.g.cs
+C:\Users\Валерия\source\repos\KittySimple\bin\Debug\KittySimple.exe.config
+C:\Users\Валерия\source\repos\KittySimple\bin\Debug\KittySimple.exe
+C:\Users\Валерия\source\repos\KittySimple\bin\Debug\KittySimple.pdb
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\KittySimple.exe
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\KittySimple.pdb
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\KittySimple.exe.config
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\ProductsWindow.baml
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\UseProductWindow.baml
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\ProductsWindow.g.cs
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\UseProductWindow.g.cs
+C:\Users\Валерия\source\repos\KittySimple\bin\Debug\EntityFramework.dll
+C:\Users\Валерия\source\repos\KittySimple\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Валерия\source\repos\KittySimple\bin\Debug\EntityFramework.xml
+C:\Users\Валерия\source\repos\KittySimple\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Валерия\source\repos\KittySimple\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\Валерия\source\repos\KittySimple\bin\Debug\ru\EntityFramework.SqlServer.resources.dll
+C:\Users\Валерия\source\repos\KittySimple\obj\Debug\KittySim.948CB32E.Up2Date
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\bin\Debug\KittySimple.exe.config
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\bin\Debug\KittySimple.exe
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\bin\Debug\KittySimple.pdb
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\bin\Debug\EntityFramework.dll
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\bin\Debug\EntityFramework.xml
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\bin\Debug\ru\EntityFramework.SqlServer.resources.dll
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\KittySimple.csproj.AssemblyReference.cache
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\LoginWindow.baml
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\ProductsWindow.baml
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\SupplierWindow.baml
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\UseProductWindow.baml
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\LoginWindow.g.cs
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\ProductsWindow.g.cs
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\SupplierWindow.g.cs
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\UseProductWindow.g.cs
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\App.g.cs
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\KittySimple_Content.g.cs
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\KittySimple_MarkupCompile.cache
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\KittySimple.g.resources
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\KittySimple.Properties.Resources.resources
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\KittySimple.csproj.GenerateResource.cache
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\KittySimple.csproj.CoreCompileInputs.cache
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\KittySim.948CB32E.Up2Date
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\KittySimple.exe
+C:\Users\Максим и Олечка\Desktop\Катя\Новая папка\Лекции\KittySimple\KittySimple\obj\Debug\KittySimple.pdb

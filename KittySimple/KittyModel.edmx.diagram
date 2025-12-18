@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="5f838392f03d492b917f2746a7f0ef29" Name="Diagram1" ZoomLevel="74">
+        <EntityTypeShape EntityType="KittyModel.OrderDetails" Width="1.5" PointX="7.125" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="KittyModel.Orders" Width="1.5" PointX="5.125" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="KittyModel.Products" Width="1.5" PointX="2.625" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="KittyModel.ProductUsage" Width="1.5" PointX="5.125" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="KittyModel.StockHistory" Width="1.5" PointX="7.25" PointY="8.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="KittyModel.Suppliers" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="KittyModel.sysdiagrams" Width="1.5" PointX="13.5" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="KittyModel.Users" Width="1.5" PointX="2.875" PointY="3.125" IsExpanded="true" />
+        <AssociationConnector Association="KittyModel.FK_OrderDetails_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="KittyModel.FK_OrderDetails_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="KittyModel.FK_Orders_Suppliers" ManuallyRouted="false" />
+        <AssociationConnector Association="KittyModel.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="KittyModel.FK_Products_Suppliers" ManuallyRouted="false" />
+        <AssociationConnector Association="KittyModel.FK_ProductUsage_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="KittyModel.FK_StockHistory_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="KittyModel.FK_ProductUsage_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="KittyModel.FK_StockHistory_Users" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

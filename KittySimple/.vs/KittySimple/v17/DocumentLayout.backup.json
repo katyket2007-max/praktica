@@ -1,0 +1,358 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3333C2F1-8403-460A-B16B-04D09D809118}|..\\KittySimple.Tests\\KittySimple.Tests.vbproj|c:\\users\\\u043C\u0430\u043A\u0441\u0438\u043C \u0438 \u043E\u043B\u0435\u0447\u043A\u0430\\desktop\\\u043A\u0430\u0442\u044F\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u043B\u0435\u043A\u0446\u0438\u0438\\kittysimple\\kittysimple.tests\\unittest1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\UseProductWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:UseProductWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|c:\\users\\\u043C\u0430\u043A\u0441\u0438\u043C \u0438 \u043E\u043B\u0435\u0447\u043A\u0430\\desktop\\\u043A\u0430\u0442\u044F\\\u043D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u043B\u0435\u043A\u0446\u0438\u0438\\kittysimple\\kittysimple\\useproductwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:useproductwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\productswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:productswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0412\u0430\u043B\u0435\u0440\u0438\u044F\\AppData\\Local\\Temp\\.vsdbgsrc\\cc40e6c9113e8e409e66507b58c06c87fa4d9cf9f4e297b5ae16de018dfbe2c9\\WpfXamlLoader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\obj\\Debug\\SupplierWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\SupplierWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\SupplierWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:SupplierWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\ProductsWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:ProductsWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\LoginWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:LoginWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\DatabaseHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:DatabaseHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\SupplierWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:SupplierWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\KittyModel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:KittyModel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\LoginWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:LoginWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\UserInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:UserInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\App.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:App.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\StockToDecimalConverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:StockToDecimalConverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\Models\\ProductModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:Models\\ProductModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\Models\\AppUserInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:Models\\AppUserInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\App.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2052C8CA-55A1-4803-9B68-2885E3F9BD23}|KittySimple.csproj|solutionrelative:App.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SupplierWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\SupplierWindow.xaml",
+              "RelativeDocumentMoniker": "SupplierWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\SupplierWindow.xaml",
+              "RelativeToolTip": "SupplierWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-15T00:24:15.895Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.vb",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple.Tests\\UnitTest1.vb",
+              "RelativeDocumentMoniker": "..\\KittySimple.Tests\\UnitTest1.vb",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple.Tests\\UnitTest1.vb*",
+              "RelativeToolTip": "..\\KittySimple.Tests\\UnitTest1.vb*",
+              "ViewState": "AgIAACoAAAAAAAAAAAAIwE8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-18T21:07:36.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UseProductWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\UseProductWindow.xaml.cs",
+              "RelativeDocumentMoniker": "UseProductWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\UseProductWindow.xaml.cs",
+              "RelativeToolTip": "UseProductWindow.xaml.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAkwFMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T01:46:31.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\ProductsWindow.xaml",
+              "RelativeDocumentMoniker": "ProductsWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\ProductsWindow.xaml",
+              "RelativeToolTip": "ProductsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-15T01:28:42.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UseProductWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\UseProductWindow.xaml",
+              "RelativeDocumentMoniker": "UseProductWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\UseProductWindow.xaml",
+              "RelativeToolTip": "UseProductWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-15T01:43:45.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SupplierWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\SupplierWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SupplierWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\SupplierWindow.xaml.cs",
+              "RelativeToolTip": "SupplierWindow.xaml.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAYwJAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T01:04:39.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\DatabaseHelper.cs",
+              "RelativeToolTip": "DatabaseHelper.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAYwOEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T00:20:40.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "LoginWindow.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAYwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T00:40:22.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\ProductsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ProductsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\ProductsWindow.xaml.cs",
+              "RelativeToolTip": "ProductsWindow.xaml.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAYwPkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T01:29:19.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KittyModel.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\KittyModel.edmx",
+              "RelativeDocumentMoniker": "KittyModel.edmx",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u043B\u0435\u0440\u0438\u044F\\source\\repos\\KittySimple\\KittyModel.edmx [Diagram1]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\\u0412\u0430\u043B\u0435\u0440\u0438\u044F\\source\\repos\\KittySimple\\KittyModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-12-15T14:01:09.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\LoginWindow.xaml",
+              "RelativeToolTip": "LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-15T00:38:50.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserInfo.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\UserInfo.cs",
+              "RelativeDocumentMoniker": "UserInfo.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\UserInfo.cs",
+              "RelativeToolTip": "UserInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:13:45.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\Product.cs",
+              "RelativeDocumentMoniker": "Product.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\Product.cs",
+              "RelativeToolTip": "Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T01:53:41.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-14T23:24:57.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StockToDecimalConverter.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\StockToDecimalConverter.cs",
+              "RelativeDocumentMoniker": "StockToDecimalConverter.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\StockToDecimalConverter.cs",
+              "RelativeToolTip": "StockToDecimalConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T00:30:50.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-15T10:47:41.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WpfXamlLoader.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0430\u043B\u0435\u0440\u0438\u044F\\AppData\\Local\\Temp\\.vsdbgsrc\\cc40e6c9113e8e409e66507b58c06c87fa4d9cf9f4e297b5ae16de018dfbe2c9\\WpfXamlLoader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\\u0412\u0430\u043B\u0435\u0440\u0438\u044F\\AppData\\Local\\Temp\\.vsdbgsrc\\cc40e6c9113e8e409e66507b58c06c87fa4d9cf9f4e297b5ae16de018dfbe2c9\\WpfXamlLoader.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0430\u043B\u0435\u0440\u0438\u044F\\AppData\\Local\\Temp\\.vsdbgsrc\\cc40e6c9113e8e409e66507b58c06c87fa4d9cf9f4e297b5ae16de018dfbe2c9\\WpfXamlLoader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\\u0412\u0430\u043B\u0435\u0440\u0438\u044F\\AppData\\Local\\Temp\\.vsdbgsrc\\cc40e6c9113e8e409e66507b58c06c87fa4d9cf9f4e297b5ae16de018dfbe2c9\\WpfXamlLoader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAawHcAAAADAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:57:21.681Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\Models\\ProductModel.cs",
+              "RelativeDocumentMoniker": "Models\\ProductModel.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\Models\\ProductModel.cs",
+              "RelativeToolTip": "Models\\ProductModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:23:22.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppUserInfo.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\Models\\AppUserInfo.cs",
+              "RelativeDocumentMoniker": "Models\\AppUserInfo.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\Models\\AppUserInfo.cs",
+              "RelativeToolTip": "Models\\AppUserInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:22:37.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T23:25:26.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SupplierWindow.g.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\obj\\Debug\\SupplierWindow.g.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\SupplierWindow.g.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u043A\u0441\u0438\u043C \u0438 \u041E\u043B\u0435\u0447\u043A\u0430\\Desktop\\\u041A\u0430\u0442\u044F\\\u041D\u043E\u0432\u0430\u044F \u043F\u0430\u043F\u043A\u0430\\\u041B\u0435\u043A\u0446\u0438\u0438\\KittySimple\\KittySimple\\obj\\Debug\\SupplierWindow.g.cs",
+              "RelativeToolTip": "obj\\Debug\\SupplierWindow.g.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAjwG0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T01:09:23.696Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
